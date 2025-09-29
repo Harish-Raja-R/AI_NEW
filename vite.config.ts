@@ -4,7 +4,7 @@ import path from "path";
 import { componentTagger } from "lovable-tagger";
 
 export default defineConfig(({ mode }) => ({
-  base: '/AI_PRODUCTIVITY_AGENT/',   // 👈 repo name here
+  base: '/AI_NEW/',   // 👈 repo name here
   server: {
     host: "::",
     port: 8080,
